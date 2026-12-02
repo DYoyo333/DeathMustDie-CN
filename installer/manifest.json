@@ -1,0 +1,116 @@
+{
+  "version": "1.0.0",
+  "tooltipVersion": "1.0.0",
+  "files": [
+    {
+      "path": "winhttp.dll",
+      "sha256": "0f39399eba05dea9419781187ae2a6b0555afcdf1859f1319b6213be7729013b",
+      "kind": "runtime"
+    },
+    {
+      "path": "doorstop_config.ini",
+      "sha256": "4d5c6dfa0f771c6a5b1b0c559aca0bd0ece7d08b08fff894708dc3b73ce73cfc",
+      "kind": "runtime"
+    },
+    {
+      "path": ".doorstop_version",
+      "sha256": "aab86e1db7618ee7d82b374862d73b7494e0267fa201410012a775de66f5eaba",
+      "kind": "runtime"
+    },
+    {
+      "path": "BepInEx/config/dmd.zhcn.cfg",
+      "sha256": "1349a790fc1eefcff9ae6b19fd7eaba78a791738b722a10ac51c3ddeb14afab6",
+      "kind": "translation"
+    },
+    {
+      "path": "BepInEx/core/0Harmony.dll",
+      "sha256": "1a21cc03424fc82c3dd1346905d16494536b9595ae4162228d99fb7c285c1031",
+      "kind": "runtime"
+    },
+    {
+      "path": "BepInEx/core/0Harmony20.dll",
+      "sha256": "ee65b412b40ead89b1f27f8165e914af6783f5db49d2ef7ca0e6de4aca8f283f",
+      "kind": "runtime"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.dll",
+      "sha256": "780f175821781c14fdc349bf214603b7bab594ac556aecb1f6679b80248133f0",
+      "kind": "runtime"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Harmony.dll",
+      "sha256": "b937e529616bb27a0fa05162a710fea79c82da126e15fec34811040c0416c4fe",
+      "kind": "runtime"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Preloader.dll",
+      "sha256": "80abc22c8d77622f1af422686749f572a8ee6606b922b8346fe110c0f628817c",
+      "kind": "runtime"
+    },
+    {
+      "path": "BepInEx/core/HarmonyXInterop.dll",
+      "sha256": "eafc025f3acf7ecd9fdc18c2309885f3feb452415d75a4f0fa058d993049b688",
+      "kind": "runtime"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.dll",
+      "sha256": "7ae470288fff4a402899c254d0a76cefef55877f5c54f96e83c797cc5bb6e2f6",
+      "kind": "runtime"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Mdb.dll",
+      "sha256": "5896d1898f616701fff18f3b2c71e6b844d2390ef9f41e1c5fccce8cb27c698e",
+      "kind": "runtime"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Pdb.dll",
+      "sha256": "174db44a067f58561510af746f3caeb032037762c57a31c8d9ee32db25174984",
+      "kind": "runtime"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Rocks.dll",
+      "sha256": "54ac539fb5ddc8b44c0e9acd0fcb7324f89d1a072edf8ebc1b06dd691e3d3927",
+      "kind": "runtime"
+    },
+    {
+      "path": "BepInEx/core/MonoMod.RuntimeDetour.dll",
+      "sha256": "40e49bb314391cd7bddc2644f8553eeba92c194b940836b103df16955c464e0c",
+      "kind": "runtime"
+    },
+    {
+      "path": "BepInEx/core/MonoMod.Utils.dll",
+      "sha256": "9d1495f147ac93c4f81f84538c1a326e8f8a6aefc78d6289d798f3ce1162c5e9",
+      "kind": "runtime"
+    },
+    {
+      "path": "BepInEx/plugins/DeathMustDie_Chinese/DeathMustDie.Chinese.dll",
+      "sha256": "68eba623b5930257aacad00e4a3beec24fdc6bff54cbce39b56ef614105f2d3f",
+      "kind": "translation"
+    },
+    {
+      "path": "BepInEx/plugins/DeathMustDie_Chinese/DeathMustDie.Chinese.TooltipSort.dll",
+      "sha256": "fe258a9e441c59715cf399ffda2be6442b90c42dea4f45a4dad1d44514f0b25b",
+      "kind": "translation"
+    },
+    {
+      "path": "BepInEx/plugins/DeathMustDie_Chinese/dialogue_zh.json",
+      "sha256": "584ebcf0e5118f68697229cf134f7ccfaf11852f871d3cad950509910a4df04f",
+      "kind": "translation"
+    },
+    {
+      "path": "BepInEx/plugins/DeathMustDie_Chinese/NotoSerifSC-Regular.otf",
+      "sha256": "e8f396decc1f0963a016a989c3d8852e863d1350996f573860a80767c83a1cd3",
+      "kind": "translation"
+    },
+    {
+      "path": "BepInEx/plugins/DeathMustDie_Chinese/strings_zh.json",
+      "sha256": "6eec8e68a18d915b6cdf44741e158afa884d8f6c43a618dbe949c07acf945b44",
+      "kind": "translation"
+    },
+    {
+      "path": "BepInEx/plugins/DeathMustDie_Chinese/value_map.json",
+      "sha256": "b1b7623e165938415b90baa15a32646aa4ce5f1ff8fb227cfb69dcdb66c18a46",
+      "kind": "translation"
+    }
+  ]
+}
